@@ -6,7 +6,7 @@
 
 You can set your git up to use your editor of choice for resolving merge conflicts, rather than having to deal with ViM. If you change your default to Atom, for example, any time you get a merge conflict Atom will open and show you in colour what the conflict is. You can click a button to choose the bit of code you want to keep, then resolve the merge conflict from there. To select your default editor, type the following into your command line:
 
-**git config --global core.editor “atom”**
+`git config --global core.editor “atom”`
 
 where you replace "atom" with your personal editor.
 
@@ -20,11 +20,11 @@ Any work on a new feature or ticket needs to happen on a local feature branch.
 
 When working in pairs/small teams, create a local feature branch on your machine to work on the ticket:
 
-**git checkout -b <_your_branch_name_here_>**
+`git checkout -b <_your_branch_name_here_>`
 
 This creates a new branch called whatever you want AND checks you out to it. If you now run:
 
-**git branch**
+`git branch`
 
 It should tell you in green that you're on your new feature branch. Proceed with the ticket, making regular commits on green.
 
@@ -34,17 +34,17 @@ When you're happy you've completed the feature and all your tests pass, the feat
 
 First, checkout out onto your local master branch:
 
-**git checkout master**
+`git checkout master`
 
 Because another team might have been working on another ticket and already completed their feature, your local master branch might be behind the remote. Run:
 
-**git pull**
+`git pull`
 
 You may see your master branch update at this point.
 
 Next, merge your feature branch in:
 
-**git merge <_your_branch_name_here_>**
+`git merge <_your_branch_name_here_>`
 
 If you're lucky, the changes from the other team that may now have been added will not interfere with the merge. The merge will finish and your local master is now the most up to date version of the whole project. Now is the time to raise a pull request on GitHub. Get it reviewed.
 
@@ -52,15 +52,15 @@ Following a review, **the team that worked on the feature** can now make the mer
 
 If you now run:
 
-**git push**
+`git push`
 
 or 
 
-**git push origin master**
+`git push origin master`
 
 if you changed your remote, the push might magically work, and everyone now has access to the newly-updated project. You can now delete your feature branch:
 
-**git branch -d <_your_branch_name_here_>**
+`git branch -d <_your_branch_name_here_>`
 
 However, if the auto-merge button was missing from the pull request page, there'll probably be a merge conflict.
 
@@ -84,14 +84,14 @@ Note: I've never done this. If this occurs, get everyone round and we'll see wha
 
 Once the correct final version of the conflicted file is ready, either use the Git integration tab in Atom to stage and commit the file (with a commit message like "Merge resolution"), or go to the command line and run:
 
-**git add .**
+`git add .`
 
 then
 
-**git commit -m "Merge resolution"**
+`git commit -m "Merge resolution"`
 
 If there was only one conflicted file, this will end the merge conflict, and the merge will finish successfully. If there's more than one conflict, each file needs to be manually edited (again, with both teams present so as to not lose any code that's important) then added after. After each edit, run:
 
-**git add <fixed_file.rb>**
+`git add <fixed_file.rb>`
 
 Once all conflicted files have been edited, make a conflict resolution commit as above.
