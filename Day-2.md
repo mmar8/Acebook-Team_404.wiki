@@ -1,3 +1,4 @@
+# Day 2: Plan
 
 The plan today is to spike an end-to-end for one of the user stories, the sign up. This will show us how the stack works together and in particular Rails.
 
