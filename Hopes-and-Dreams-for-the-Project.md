@@ -1,4 +1,5 @@
-# Hopes and Dreams for the Project 
+# Our Personal Goals
+
 The first thing that we discussed when we started to work on this project was what did we want to get out of the exercise as a whole.
 We went around the group twice so that everyone would have a chance to reflect on the answers that the others had given to see if they wanted anything to add.
 
