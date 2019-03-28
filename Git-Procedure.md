@@ -26,11 +26,39 @@ This creates a new branch called whatever you want AND checks you out to it. If 
 
 `git branch`
 
-It should tell you in green that you're on your new feature branch. Proceed with the ticket, making regular commits on green.
+It should tell you in green that you're on your new feature branch. 
 
-## Finishing your feature and merge to master
+Next, create a remote branch on GitHub:
 
-When you're happy you've completed the feature and all your tests pass, the feature branch needs to be merged back into your local master.
+`git push -u origin <your_branch_name_here>`
+
+Proceed with the ticket, making regular commits on green.
+
+## Finishing your feature and creating a pull request
+
+When you're happy you've completed the feature and all your tests pass, push to your remote one final time. Next, go to the repository on GitHub and click 'Branches':
+
+
+![](https://user-images.githubusercontent.com/45756651/55163857-77cbca80-5162-11e9-8546-e7eff4cb5afa.png)
+
+
+Next, find your feature branch and click 'New pull request':
+
+
+![](https://user-images.githubusercontent.com/45756651/55164207-2bcd5580-5163-11e9-9290-d2ece69a73a5.png)
+
+
+In the next page, click the 'Choose a base repository' button and make sure our repository is selected (the one highlighted in blue):
+
+
+![](https://user-images.githubusercontent.com/45756651/55164699-0a209e00-5164-11e9-89f4-46e87c361d35.png)
+
+ 
+Fill out the text box with a title and a helpful description of what functionality the feature branch adds, or what problem it fixed, then click the big green 'Create pull request' button.
+
+Once the team has reviewed and approved the changes, possibly with comments, the team that owns the feature branch clicks the 'Merge' button.
+
+## IGNORE STUFF BELOW
 
 First, checkout out onto your local master branch:
 
